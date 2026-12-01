@@ -64,13 +64,15 @@ My second day in Nikkō was a long trip up the mountain by bus through switchbac
 They have an elevator that takes you down to the bottom of the falls. I'm not going to lie, when I saw the falls I thought "This is not nearly as tall as Niagara," but it turns out Kegon Falls is almost twice the height of Niagara. As you can see though, not nearly as wide, and that's what _really_ counts.
 
 {% include img.html src='/assets/images/tokyo-part-three-2026/kegon-falls-0001.jpg' %}
-{% include img.html src='/assets/images/tokyo-part-three-2026/kegon-falls-0002.jpg' %}
 
 Anyway, a very beautiful spot! The rock structures surrounding the falls were so jagged and beautiful. It's as if the falls were nestled within these jagged rocks. Perfecto!
 
 {% include img.html src='/assets/images/tokyo-part-three-2026/kegon-rocks-0001.jpg' caption='Phwoah'%}
 {% include img.html src='/assets/images/tokyo-part-three-2026/kegon-rocks-0002.jpg' caption='Dude'%}
 {% include img.html src='/assets/images/tokyo-part-three-2026/kegon-rocks-0003.jpg' caption='Gnarly'%}
+
+It was pretty cold up here in the mountain, but the view of the Lake Chūzenji at sunset was superb.
+{% include img.html src='/assets/images/tokyo-part-three-2026/lake-chuzenji.jpg' %}
 
 ## Goodbye Tokyo!
 So, that wrapped up my short little trip to Nikko. After that, I had just a couple nights before leaving my share house.
