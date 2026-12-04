@@ -58,12 +58,6 @@ li, ul {
   text-decoration-line: none;
 }
 
- {
-  background-color: #ff6420;
-  color: white;
-}
-
-
 .nav-links {
   display: flex;
   justify-content: flex-start;
@@ -113,17 +107,16 @@ li, ul {
 
 .post-card--link:hover,
 p a:hover,
-.footer-link: hover,
+.footer-link:hover,
 .footer-link:hover,
 .nav-home:hover,
 .nav-link:hover,
 .post-card--link:active,
 p a:active,
-.footer-link: active,
+.footer-link:active,
 .footer-link:active,
 .nav-home:active,
-.nav-link:active
-{
+.nav-link:active {
   background-color: #ff6420;
   color: white;
 }
