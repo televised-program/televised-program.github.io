@@ -40,6 +40,10 @@ h2 {
   font-size: 1.5rem;
 }
 
+li, ul {
+  line-height: 1.3;
+}
+
 
 // nav
 .nav-home {
@@ -54,8 +58,9 @@ h2 {
   text-decoration-line: none;
 }
 
-.nav-home:hover, .nav-link:hover {
-  background-color: lightgrey;
+ {
+  background-color: #ff6420;
+  color: white;
 }
 
 
@@ -105,10 +110,22 @@ h2 {
   text-decoration-style: dotted;
   text-decoration-thickness: .1em;
 }
-.post-card--link:hover, p a:hover {
-  background-color: lightgrey;
-  text-decoration-line: underline;
-  text-decoration-style: dotted;
+
+.post-card--link:hover,
+p a:hover,
+.footer-link: hover,
+.footer-link:hover,
+.nav-home:hover,
+.nav-link:hover,
+.post-card--link:active,
+p a:active,
+.footer-link: active,
+.footer-link:active,
+.nav-home:active,
+.nav-link:active
+{
+  background-color: #ff6420;
+  color: white;
 }
 
 
@@ -126,10 +143,6 @@ footer {
   margin-left: 0;
   text-decoration: none;
   color: inherit;
-}
-
-.footer-link:hover {
-  background-color: lightgrey;
 }
 
 img {
